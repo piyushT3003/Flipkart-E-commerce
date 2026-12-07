@@ -1,0 +1,141 @@
+{
+ "name": "Flipkart Analytics Dark",
+ "dataColors": [
+  "#338CED",
+  "#E76624",
+  "#00A888",
+  "#D28E05",
+  "#E24D8B",
+  "#0AAC23",
+  "#9887EF",
+  "#EB6263"
+ ],
+ "background": "#191919",
+ "foreground": "#EFEFEF",
+ "tableAccent": "#338CED",
+ "good": "#0AAC23",
+ "neutral": "#D28E05",
+ "bad": "#EB6263",
+ "maximum": "#1757AC",
+ "center": "#9DC8F7",
+ "minimum": "#CCE3FD",
+ "textClasses": {
+  "label": {
+   "fontSize": 10,
+   "fontFace": "Segoe UI",
+   "color": "#9C9C9C"
+  },
+  "callout": {
+   "fontSize": 24,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#EFEFEF"
+  },
+  "title": {
+   "fontSize": 12,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#EFEFEF"
+  },
+  "header": {
+   "fontSize": 12,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#EFEFEF"
+  }
+ },
+ "visualStyles": {
+  "*": {
+   "*": {
+    "background": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#191919"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "border": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#2C2F35"
+       }
+      },
+      "radius": 12
+     }
+    ],
+    "title": [
+     {
+      "show": true,
+      "fontColor": {
+       "solid": {
+        "color": "#EFEFEF"
+       }
+      },
+      "fontSize": 12,
+      "alignment": "left"
+     }
+    ],
+    "categoryAxis": [
+     {
+      "labelColor": {
+       "solid": {
+        "color": "#9C9C9C"
+       }
+      },
+      "showAxisTitle": false
+     }
+    ],
+    "valueAxis": [
+     {
+      "labelColor": {
+       "solid": {
+        "color": "#9C9C9C"
+       }
+      },
+      "showAxisTitle": false,
+      "gridlineColor": {
+       "solid": {
+        "color": "#2C2F35"
+       }
+      }
+     }
+    ],
+    "legend": [
+     {
+      "labelColor": {
+       "solid": {
+        "color": "#9C9C9C"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#0C0E12"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "outspace": [
+     {
+      "color": {
+       "solid": {
+        "color": "#0C0E12"
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}
