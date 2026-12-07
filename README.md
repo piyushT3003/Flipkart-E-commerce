@@ -24,7 +24,9 @@ Built for Data Warehousing and Mining (E1CAA311), BCA Semester IV, Alliance Univ
 | File | What it is |
 |---|---|
 | `Flipkart_Analytics_Dashboard.html` | Interactive dashboard (open in any browser, dark and light theme) |
-| `Power BI.pbix` | The Power BI report (open in Power BI Desktop) |
+| `Power BI.pbix` | The Power BI report, dark theme (open in Power BI Desktop) |
+| `Flipkart_Dark_Theme.json` | Matching Power BI theme (View → Themes → Browse for themes) |
+| `screenshots/` | Dashboard screenshots used in this README |
 | `flipkard.csv` | Source data: 80,000 product listings, 25 columns |
 | `DWM report.pdf` | Full project report |
 | `DAX_fixes.md` | Corrected DAX measures and price-tier logic |
@@ -41,6 +43,40 @@ Checked duplicates on `product_id`, handled missing values, fixed data types, fi
 
 **3. DAX measures**
 Revenue is calculated as `SUMX(flipkard, flipkard[final_price] * flipkard[units_sold])`. See `DAX_fixes.md` for the full list.
+
+## Dashboard preview
+
+Screenshots of the interactive dashboard (`Flipkart_Analytics_Dashboard.html`).
+
+### Overview
+Revenue, units, products, rating and price KPIs, revenue over time and by category, plus three key insights.
+
+![Overview](screenshots/01-overview.png)
+
+### Trends
+Revenue by listing year, units sold by month, and when products get listed.
+
+![Trends](screenshots/02-trends.png)
+
+### Categories and brands
+Revenue by brand, units by category, and a category × brand revenue index (100 = expected).
+
+![Categories and brands](screenshots/03-categories-brands.png)
+
+### Cities and sellers
+Bubble map of seller cities, with revenue by city and by seller.
+
+![Cities and sellers](screenshots/04-cities-sellers.png)
+
+### Pricing and discounts
+Premium listings earn most of the revenue, discounts don't lift volume, and rating, delivery days and return window don't move sales.
+
+![Pricing and discounts](screenshots/05-pricing-discounts.png)
+
+### Products
+Searchable, sortable table of the top 400 products by revenue.
+
+![Products](screenshots/06-products.png)
 
 ## Dashboard pages
 
